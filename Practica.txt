@@ -1,1 +1,10 @@
-HOLA MUNDO
+Introduccion a git
+- Git init: Inicializa un repositorio
+- Git status: Muestra el estado de los archivos
+- Git add nombre archivo: Agrega el archivo al área de preparado
+- Git commit -m "mensaje": crea una versión de mi proyecto
+- Git log: muestra las versiones guardadas
+
+EN CASO DE NO ESTAR REGISTRADO
+- Git config user.email "mi_correo@ejemplo.com"
+- Git config user.name "tu nombre"
